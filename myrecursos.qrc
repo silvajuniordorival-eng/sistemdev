@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="img">
+    <file>assets/Youtube.png</file>
+    <file>assets/whatsApp.png</file>
+    <file>assets/menu2.png</file>
+    <file>assets/menu1.png</file>
+    <file>assets/logo_sysdev_240px(1).png</file>
+    <file>assets/logo_sysdev_240px.png</file>
+  </qresource>
+</RCC>
